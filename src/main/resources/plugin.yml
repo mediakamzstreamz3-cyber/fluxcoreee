@@ -1,0 +1,24 @@
+name: FluxCore
+version: 1.0
+main: me.shop.ShopPlugin
+api-version: '1.21'
+commands:
+  shop: {description: Open the shop}
+  tags: {description: Buy and equip tags}
+  shards: {description: See your Shards, usage: "/shards [give <player> <amount>]"}
+  balance: {description: balance, aliases: [bal]}
+  pay: {description: pay}
+  eco: {description: eco, permission: shop.admin}
+  spawn: {description: spawn}
+  setspawn: {description: setspawn, permission: shop.admin}
+  home: {description: home}
+  sethome: {description: sethome}
+  delhome: {description: delhome}
+  tpa: {description: tpa}
+  tpaccept: {description: tpaccept}
+  tpdeny: {description: tpdeny}
+  team: {description: team}
+  crates: {description: crates}
+  gems: {description: See your Gems, usage: "/gems [give <player> <amount>]"}
+permissions:
+  shop.admin: {default: op}
